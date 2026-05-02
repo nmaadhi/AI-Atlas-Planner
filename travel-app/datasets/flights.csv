@@ -1,0 +1,460 @@
+origin_city,dest_city,airline,price,duration_hrs
+Delhi,Agra,Vistara,3900,1.2
+Delhi,Varanasi,Akasa Air,7800,2.4
+Delhi,Ayodhya,Akasa Air,5200,2.4
+Delhi,Prayagraj,Akasa Air,8500,2.2
+Delhi,Lucknow,Akasa Air,5200,3.7
+Delhi,Jaisalmer,Air India,10200,1.8
+Delhi,Jodhpur,Air India,11700,1.9
+Delhi,Mount Abu,Akasa Air,5400,3.4
+Delhi,Bikaner,IndiGo,8000,1.1
+Delhi,Sawai Madhopur,Air India,11600,1.7
+Delhi,Mumbai,Akasa Air,9500,1.6
+Delhi,Pune,Vistara,8700,2.1
+Delhi,Mahabaleshwar,Akasa Air,8500,1.2
+Delhi,Panchgani,Akasa Air,5200,1.6
+Delhi,Aurangabad,Akasa Air,10600,1.7
+Delhi,Nashik,Vistara,9800,1.5
+Delhi,Shirdi,IndiGo,8900,2.7
+Delhi,Goa,Akasa Air,3300,3.5
+Delhi,Munnar,Vistara,7400,3.1
+Delhi,Thiruvananthapuram,IndiGo,9800,2.4
+Delhi,Rishikesh,Vistara,5300,3.5
+Delhi,Haridwar,Air India,5100,3.6
+Delhi,Kedarnath,Air India,8800,1.1
+Delhi,Badrinath,Akasa Air,7000,2.5
+Delhi,Ramnagar,Akasa Air,10800,2.1
+Delhi,Shimla,Air India,11400,1.7
+Delhi,Manali,Akasa Air,3700,1.2
+Delhi,Dharamshala,Akasa Air,9700,1.9
+Delhi,Dalhousie,SpiceJet,5000,1.7
+Delhi,Leh,SpiceJet,8800,2.4
+Delhi,Srinagar,IndiGo,7100,2.5
+Delhi,Pahalgam,Akasa Air,4600,3.3
+Delhi,Sonamarg,Akasa Air,12000,1.1
+Delhi,Darjeeling,SpiceJet,3600,1.1
+Delhi,Kolkata,SpiceJet,4800,2.7
+Delhi,Pelling,Vistara,9200,1.3
+Delhi,Shillong,IndiGo,4100,3.6
+Delhi,Cherrapunji,SpiceJet,11400,3.7
+Delhi,Tawang,Vistara,4600,3.4
+Delhi,Kaziranga,Vistara,10100,1.6
+Delhi,Mysore,IndiGo,8500,1.8
+Delhi,Hampi,Vistara,10100,3.0
+Delhi,Gokarna,SpiceJet,7400,3.8
+Delhi,Bangalore,IndiGo,6300,3.5
+Delhi,Kodaikanal,Air India,5600,1.8
+Delhi,Mahabalipuram,SpiceJet,9000,3.0
+Delhi,Madurai,Akasa Air,11600,1.8
+Delhi,Rameswaram,Air India,9900,1.7
+Delhi,Kanyakumari,SpiceJet,11700,2.1
+Delhi,Tirupati,Air India,8900,2.4
+Delhi,Visakhapatnam,IndiGo,6900,1.8
+Delhi,Hyderabad,IndiGo,9400,3.8
+Delhi,Khajuraho,SpiceJet,8200,3.6
+Delhi,Gwalior,SpiceJet,10700,3.2
+Delhi,Bhopal,SpiceJet,3400,3.3
+Delhi,Indore,Vistara,4300,1.3
+Delhi,Ujjain,Air India,7300,1.5
+Delhi,Sanchi,Akasa Air,6700,1.1
+Delhi,Umaria,SpiceJet,6200,1.8
+Delhi,Mandla,Akasa Air,4900,1.0
+Delhi,Seoni,Vistara,7700,3.2
+Delhi,Bhuj,Air India,9100,2.7
+Delhi,Talala,SpiceJet,9900,3.2
+Delhi,Dwarka,Air India,3700,2.7
+Delhi,Kevadia,Akasa Air,10100,1.4
+Delhi,Amritsar,Vistara,7300,2.8
+Delhi,Chandigarh,Air India,10200,1.2
+Delhi,Puri,SpiceJet,4900,4.0
+Mumbai,Vrindavan,IndiGo,8400,1.1
+Mumbai,Prayagraj,Vistara,3100,2.0
+Mumbai,Lucknow,Akasa Air,5100,1.6
+Mumbai,Jaipur,Akasa Air,9200,1.3
+Mumbai,Udaipur,Air India,5000,1.9
+Mumbai,Jodhpur,Akasa Air,6100,2.3
+Mumbai,Pushkar,SpiceJet,11600,2.9
+Mumbai,Mount Abu,Vistara,7100,2.6
+Mumbai,Sawai Madhopur,Akasa Air,3300,1.3
+Mumbai,Pune,Vistara,8100,2.8
+Mumbai,Lonavala,Air India,6500,1.6
+Mumbai,Mahabaleshwar,IndiGo,5800,3.0
+Mumbai,Panchgani,Akasa Air,8900,3.1
+Mumbai,Nashik,Akasa Air,6100,1.3
+Mumbai,Shirdi,SpiceJet,10900,2.4
+Mumbai,Panaji,IndiGo,11000,2.2
+Mumbai,Kochi,Vistara,9800,3.7
+Mumbai,Alleppey,Vistara,10700,1.4
+Mumbai,Wayanad,Air India,6400,1.8
+Mumbai,Thiruvananthapuram,SpiceJet,11100,1.9
+Mumbai,Rishikesh,Air India,11200,1.1
+Mumbai,Haridwar,SpiceJet,7200,4.0
+Mumbai,Nainital,Akasa Air,4700,3.1
+Mumbai,Mussoorie,IndiGo,3700,2.5
+Mumbai,Kedarnath,IndiGo,6300,2.3
+Mumbai,Chamoli,Akasa Air,9900,3.4
+Mumbai,Ramnagar,Vistara,3500,2.3
+Mumbai,Manali,Vistara,9900,2.2
+Mumbai,Kaza,Akasa Air,10200,3.1
+Mumbai,Kasol,SpiceJet,5100,2.6
+Mumbai,Dalhousie,Air India,3400,1.1
+Mumbai,Leh,Akasa Air,4800,3.2
+Mumbai,Srinagar,IndiGo,10400,1.9
+Mumbai,Gulmarg,Akasa Air,6800,2.1
+Mumbai,Pahalgam,Akasa Air,6200,3.5
+Mumbai,Sonamarg,Air India,10800,1.6
+Mumbai,Darjeeling,SpiceJet,7300,2.8
+Mumbai,Pelling,Vistara,8000,1.9
+Mumbai,Shillong,SpiceJet,3800,3.8
+Mumbai,Cherrapunji,IndiGo,9800,2.4
+Mumbai,Kaziranga,IndiGo,9700,2.2
+Mumbai,Guwahati,Air India,3400,2.7
+Mumbai,Mysore,Akasa Air,3900,3.9
+Mumbai,Hampi,Air India,3300,1.8
+Mumbai,Madikeri,IndiGo,8600,2.3
+Mumbai,Chikmagalur,SpiceJet,5800,1.2
+Mumbai,Mahabalipuram,IndiGo,11200,1.6
+Mumbai,Madurai,Akasa Air,10400,1.1
+Mumbai,Rameswaram,SpiceJet,7500,2.8
+Mumbai,Kanyakumari,Vistara,3700,1.5
+Mumbai,Tirupati,Vistara,10100,1.6
+Mumbai,Khajuraho,SpiceJet,9400,2.6
+Mumbai,Orchha,IndiGo,5000,2.4
+Mumbai,Umaria,Air India,11600,3.2
+Mumbai,Mandla,IndiGo,8300,2.3
+Mumbai,Veraval,Vistara,7100,1.7
+Mumbai,Dwarka,Akasa Air,10200,3.3
+Mumbai,Kevadia,IndiGo,5100,1.2
+Mumbai,Amritsar,Vistara,9200,2.2
+Mumbai,Chandigarh,SpiceJet,4700,2.0
+Mumbai,Puri,IndiGo,6200,3.7
+Bangalore,Varanasi,Akasa Air,8900,1.9
+Bangalore,Vrindavan,Air India,6300,2.9
+Bangalore,Ayodhya,Vistara,8500,2.8
+Bangalore,Prayagraj,Air India,6800,2.4
+Bangalore,Lucknow,IndiGo,8900,1.0
+Bangalore,Jaipur,Vistara,3700,3.9
+Bangalore,Jodhpur,Air India,9100,3.4
+Bangalore,Mount Abu,Akasa Air,6100,3.6
+Bangalore,Bikaner,Akasa Air,11000,1.6
+Bangalore,Mumbai,Akasa Air,10900,3.1
+Bangalore,Lonavala,Akasa Air,5600,3.8
+Bangalore,Mahabaleshwar,Air India,3700,2.4
+Bangalore,Aurangabad,IndiGo,7800,3.5
+Bangalore,Goa,Akasa Air,7300,1.0
+Bangalore,Panaji,Akasa Air,5400,3.6
+Bangalore,Kochi,SpiceJet,8600,3.4
+Bangalore,Munnar,IndiGo,9100,1.4
+Bangalore,Alleppey,SpiceJet,11800,1.9
+Bangalore,Wayanad,Akasa Air,9400,3.9
+Bangalore,Nainital,IndiGo,5800,2.0
+Bangalore,Mussoorie,IndiGo,9400,3.9
+Bangalore,Auli,Vistara,6300,2.5
+Bangalore,Badrinath,IndiGo,7700,2.9
+Bangalore,Ramnagar,IndiGo,6900,3.7
+Bangalore,Shimla,Akasa Air,5000,4.0
+Bangalore,Manali,Vistara,9700,2.4
+Bangalore,Dharamshala,SpiceJet,6200,2.2
+Bangalore,Kaza,Vistara,10600,2.5
+Bangalore,Kasol,SpiceJet,7600,3.5
+Bangalore,Dalhousie,SpiceJet,5800,1.2
+Bangalore,Leh,Akasa Air,6500,2.3
+Bangalore,Srinagar,IndiGo,9400,3.1
+Bangalore,Gulmarg,Air India,4500,1.0
+Bangalore,Pahalgam,IndiGo,6600,3.9
+Bangalore,Darjeeling,SpiceJet,5000,1.7
+Bangalore,Kolkata,IndiGo,7600,2.9
+Bangalore,Gangtok,Air India,8400,1.5
+Bangalore,Pelling,SpiceJet,9300,2.5
+Bangalore,Shillong,Air India,4300,1.2
+Bangalore,Tawang,IndiGo,11500,3.4
+Bangalore,Kaziranga,Air India,6600,2.8
+Bangalore,Guwahati,IndiGo,6200,1.2
+Bangalore,Hampi,Vistara,7700,2.7
+Bangalore,Madikeri,Air India,10700,2.3
+Bangalore,Gokarna,IndiGo,7900,2.8
+Bangalore,Kodaikanal,SpiceJet,9500,3.9
+Bangalore,Chennai,IndiGo,9300,3.8
+Bangalore,Mahabalipuram,Vistara,3900,3.0
+Bangalore,Madurai,Air India,7300,2.8
+Bangalore,Tirupati,Vistara,9700,3.3
+Bangalore,Hyderabad,IndiGo,4100,3.3
+Bangalore,Khajuraho,Air India,11000,1.5
+Bangalore,Orchha,Air India,4300,1.9
+Bangalore,Bhopal,IndiGo,4000,1.8
+Bangalore,Indore,Vistara,11000,2.4
+Bangalore,Ujjain,SpiceJet,9200,2.8
+Bangalore,Sanchi,Air India,3400,2.8
+Bangalore,Umaria,Air India,3100,4.0
+Bangalore,Mandla,SpiceJet,6800,2.8
+Bangalore,Seoni,IndiGo,9300,1.9
+Bangalore,Veraval,Vistara,6600,3.2
+Bangalore,Dwarka,Air India,4100,2.9
+Bangalore,Amritsar,Air India,4900,2.7
+Bangalore,Puri,Air India,11500,3.0
+Chennai,Agra,Air India,11200,3.0
+Chennai,Varanasi,Vistara,11200,4.0
+Chennai,Ayodhya,Air India,3400,2.6
+Chennai,Prayagraj,Vistara,7600,3.1
+Chennai,Udaipur,Akasa Air,4700,3.0
+Chennai,Jodhpur,Vistara,10100,3.9
+Chennai,Pushkar,Akasa Air,5800,3.0
+Chennai,Mount Abu,IndiGo,5000,1.3
+Chennai,Bikaner,Akasa Air,6000,2.2
+Chennai,Mumbai,Akasa Air,11700,2.5
+Chennai,Pune,IndiGo,10300,3.4
+Chennai,Lonavala,IndiGo,4400,3.9
+Chennai,Mahabaleshwar,Akasa Air,7800,3.0
+Chennai,Panchgani,IndiGo,3700,1.7
+Chennai,Nashik,Air India,9600,2.4
+Chennai,Shirdi,Air India,9100,2.7
+Chennai,Goa,SpiceJet,3400,3.9
+Chennai,Panaji,Vistara,8500,3.3
+Chennai,Kochi,SpiceJet,4700,3.3
+Chennai,Munnar,Vistara,7400,2.8
+Chennai,Alleppey,Akasa Air,9600,2.4
+Chennai,Wayanad,IndiGo,9100,3.1
+Chennai,Rishikesh,Vistara,4500,2.9
+Chennai,Nainital,Akasa Air,5200,2.4
+Chennai,Mussoorie,IndiGo,10000,3.1
+Chennai,Auli,Air India,11600,3.7
+Chennai,Chamoli,Akasa Air,3600,3.8
+Chennai,Shimla,IndiGo,11700,2.5
+Chennai,Manali,Vistara,9000,2.3
+Chennai,Dharamshala,SpiceJet,3100,2.1
+Chennai,Kaza,Vistara,3500,1.5
+Chennai,Kasol,Vistara,9600,2.5
+Chennai,Leh,SpiceJet,10900,1.9
+Chennai,Srinagar,Vistara,7100,3.0
+Chennai,Gulmarg,Air India,6800,1.4
+Chennai,Pahalgam,SpiceJet,9700,2.6
+Chennai,Kolkata,Air India,7700,2.4
+Chennai,Gangtok,Vistara,6900,3.0
+Chennai,Pelling,IndiGo,3700,2.8
+Chennai,Shillong,Vistara,10800,4.0
+Chennai,Cherrapunji,Akasa Air,8700,3.7
+Chennai,Tawang,Air India,7500,3.1
+Chennai,Kaziranga,Akasa Air,11400,3.9
+Chennai,Mysore,Vistara,7400,2.7
+Chennai,Madikeri,Air India,11800,1.3
+Chennai,Bangalore,IndiGo,9300,3.8
+Chennai,Ooty,SpiceJet,5600,2.3
+Chennai,Mahabalipuram,Air India,9500,3.1
+Chennai,Tirupati,IndiGo,3200,3.9
+Chennai,Visakhapatnam,Vistara,8400,2.4
+Chennai,Gwalior,SpiceJet,4800,2.5
+Chennai,Bhopal,Air India,10000,1.5
+Chennai,Ujjain,Air India,5400,2.0
+Chennai,Umaria,Vistara,5300,3.4
+Chennai,Mandla,Air India,9300,1.3
+Chennai,Seoni,IndiGo,8900,2.7
+Chennai,Ahmedabad,Air India,7800,2.4
+Chennai,Bhuj,IndiGo,5300,2.1
+Chennai,Veraval,IndiGo,7000,1.2
+Chennai,Dwarka,Vistara,10700,2.2
+Chennai,Kevadia,Akasa Air,5800,2.5
+Chennai,Amritsar,Vistara,11200,1.9
+Kolkata,Agra,SpiceJet,6200,1.8
+Kolkata,Mathura,Air India,6300,2.9
+Kolkata,Vrindavan,Akasa Air,3700,2.7
+Kolkata,Ayodhya,SpiceJet,11200,1.6
+Kolkata,Prayagraj,Akasa Air,4700,2.5
+Kolkata,Jaipur,Air India,5300,3.3
+Kolkata,Udaipur,SpiceJet,3700,3.7
+Kolkata,Jaisalmer,SpiceJet,4600,3.4
+Kolkata,Bikaner,Akasa Air,5100,2.3
+Kolkata,Sawai Madhopur,IndiGo,3900,3.2
+Kolkata,Pune,Akasa Air,10600,1.3
+Kolkata,Lonavala,Vistara,8600,4.0
+Kolkata,Panchgani,Vistara,10000,3.9
+Kolkata,Nashik,Vistara,6000,3.5
+Kolkata,Goa,Akasa Air,9400,3.5
+Kolkata,Panaji,Vistara,3200,1.5
+Kolkata,Kochi,SpiceJet,7300,2.6
+Kolkata,Munnar,Akasa Air,4600,1.1
+Kolkata,Alleppey,Air India,3200,2.1
+Kolkata,Wayanad,SpiceJet,9700,2.1
+Kolkata,Thiruvananthapuram,SpiceJet,10000,2.1
+Kolkata,Rishikesh,SpiceJet,7600,3.1
+Kolkata,Haridwar,Akasa Air,9700,1.3
+Kolkata,Nainital,Air India,6700,3.3
+Kolkata,Mussoorie,SpiceJet,9500,1.0
+Kolkata,Auli,SpiceJet,7000,1.0
+Kolkata,Kedarnath,Akasa Air,8200,2.0
+Kolkata,Badrinath,SpiceJet,3800,3.4
+Kolkata,Chamoli,SpiceJet,6800,1.3
+Kolkata,Ramnagar,Vistara,5600,3.8
+Kolkata,Shimla,Akasa Air,4300,2.7
+Kolkata,Manali,Air India,6900,3.0
+Kolkata,Dharamshala,IndiGo,7500,1.2
+Kolkata,Kaza,IndiGo,5300,1.8
+Kolkata,Kasol,SpiceJet,4600,2.5
+Kolkata,Dalhousie,IndiGo,6400,3.1
+Kolkata,Leh,Akasa Air,3500,1.4
+Kolkata,Srinagar,IndiGo,6200,2.8
+Kolkata,Sonamarg,SpiceJet,10100,2.5
+Kolkata,Darjeeling,IndiGo,8100,1.5
+Kolkata,Gosaba,IndiGo,9300,2.3
+Kolkata,Gangtok,Akasa Air,9700,1.9
+Kolkata,Pelling,Air India,8900,1.7
+Kolkata,Tawang,IndiGo,9900,3.0
+Kolkata,Mysore,Akasa Air,3600,2.0
+Kolkata,Hampi,Vistara,8200,3.3
+Kolkata,Madikeri,SpiceJet,11100,3.5
+Kolkata,Bangalore,IndiGo,4800,1.1
+Kolkata,Kodaikanal,SpiceJet,10300,3.0
+Kolkata,Chennai,Air India,4500,1.8
+Kolkata,Mahabalipuram,IndiGo,4200,3.9
+Kolkata,Rameswaram,Akasa Air,11400,3.6
+Kolkata,Tirupati,Vistara,4700,1.4
+Kolkata,Visakhapatnam,SpiceJet,8800,1.8
+Kolkata,Hyderabad,Akasa Air,8500,1.2
+Kolkata,Gwalior,IndiGo,6600,1.3
+Kolkata,Bhopal,Vistara,11100,1.6
+Kolkata,Umaria,IndiGo,11000,3.6
+Kolkata,Mandla,Air India,4500,1.3
+Kolkata,Seoni,SpiceJet,7200,2.1
+Kolkata,Ahmedabad,Akasa Air,10900,1.3
+Kolkata,Bhuj,IndiGo,7000,2.7
+Kolkata,Talala,SpiceJet,4800,3.9
+Kolkata,Veraval,SpiceJet,7500,1.9
+Kolkata,Kevadia,Air India,10600,3.0
+Kolkata,Amritsar,IndiGo,7800,1.0
+Kolkata,Chandigarh,IndiGo,11000,1.9
+Hyderabad,Agra,SpiceJet,4300,1.9
+Hyderabad,Varanasi,SpiceJet,9500,3.9
+Hyderabad,Mathura,Vistara,5800,2.7
+Hyderabad,Vrindavan,Vistara,8000,1.3
+Hyderabad,Prayagraj,SpiceJet,10600,1.1
+Hyderabad,Lucknow,Vistara,5100,2.9
+Hyderabad,Jaipur,IndiGo,10600,3.4
+Hyderabad,Udaipur,IndiGo,8500,2.8
+Hyderabad,Jaisalmer,Akasa Air,3900,3.1
+Hyderabad,Jodhpur,IndiGo,10900,2.9
+Hyderabad,Mount Abu,Air India,6800,3.5
+Hyderabad,Mumbai,IndiGo,10600,2.3
+Hyderabad,Mahabaleshwar,Akasa Air,6500,2.0
+Hyderabad,Panchgani,SpiceJet,5300,1.8
+Hyderabad,Aurangabad,Air India,11300,3.3
+Hyderabad,Nashik,IndiGo,3500,3.6
+Hyderabad,Shirdi,Air India,4700,3.7
+Hyderabad,Panaji,IndiGo,5900,2.0
+Hyderabad,Kochi,Vistara,6700,1.6
+Hyderabad,Wayanad,Akasa Air,5300,3.4
+Hyderabad,Thiruvananthapuram,IndiGo,4900,2.5
+Hyderabad,Rishikesh,Vistara,9400,3.1
+Hyderabad,Haridwar,Air India,11500,3.8
+Hyderabad,Nainital,Vistara,3500,1.1
+Hyderabad,Auli,Akasa Air,3600,2.0
+Hyderabad,Badrinath,Air India,8700,2.3
+Hyderabad,Chamoli,Air India,11800,2.8
+Hyderabad,Ramnagar,Air India,10000,3.1
+Hyderabad,Manali,Akasa Air,3800,4.0
+Hyderabad,Dalhousie,Akasa Air,7800,3.6
+Hyderabad,Leh,Akasa Air,11000,1.8
+Hyderabad,Srinagar,Air India,3600,3.9
+Hyderabad,Gulmarg,IndiGo,4000,1.8
+Hyderabad,Sonamarg,IndiGo,8500,3.8
+Hyderabad,Darjeeling,IndiGo,4800,2.7
+Hyderabad,Gosaba,Vistara,4400,4.0
+Hyderabad,Pelling,Vistara,5900,2.3
+Hyderabad,Cherrapunji,IndiGo,10200,1.5
+Hyderabad,Tawang,Air India,3800,1.7
+Hyderabad,Guwahati,Akasa Air,6800,2.0
+Hyderabad,Hampi,Vistara,8500,3.9
+Hyderabad,Gokarna,Vistara,11400,3.1
+Hyderabad,Chikmagalur,IndiGo,4300,3.9
+Hyderabad,Bangalore,Akasa Air,11500,2.3
+Hyderabad,Ooty,IndiGo,6900,2.3
+Hyderabad,Kodaikanal,Akasa Air,6800,2.3
+Hyderabad,Mahabalipuram,Air India,11100,2.9
+Hyderabad,Rameswaram,Air India,4200,1.4
+Hyderabad,Tirupati,IndiGo,8800,3.8
+Hyderabad,Visakhapatnam,Akasa Air,11300,1.3
+Hyderabad,Gwalior,Akasa Air,11300,3.5
+Hyderabad,Bhopal,Air India,4900,1.9
+Hyderabad,Indore,Vistara,5300,1.3
+Hyderabad,Ujjain,Akasa Air,6200,1.0
+Hyderabad,Sanchi,Air India,10400,1.9
+Hyderabad,Umaria,IndiGo,8800,3.4
+Hyderabad,Mandla,IndiGo,8200,3.7
+Hyderabad,Seoni,Akasa Air,8200,1.6
+Hyderabad,Ahmedabad,Air India,6200,1.8
+Hyderabad,Bhuj,Akasa Air,6500,1.0
+Hyderabad,Veraval,Vistara,6800,3.6
+Hyderabad,Dwarka,IndiGo,6600,1.3
+Hyderabad,Kevadia,IndiGo,5900,2.4
+Hyderabad,Amritsar,SpiceJet,9800,3.1
+Hyderabad,Puri,SpiceJet,9400,3.4
+Ahmedabad,Varanasi,Akasa Air,8400,1.4
+Ahmedabad,Mathura,IndiGo,3800,2.6
+Ahmedabad,Vrindavan,Vistara,5600,3.7
+Ahmedabad,Ayodhya,Akasa Air,4700,2.5
+Ahmedabad,Prayagraj,Air India,3600,1.8
+Ahmedabad,Udaipur,Vistara,10000,2.5
+Ahmedabad,Jodhpur,Akasa Air,7600,2.5
+Ahmedabad,Pushkar,IndiGo,10400,1.7
+Ahmedabad,Mount Abu,IndiGo,4600,2.7
+Ahmedabad,Bikaner,SpiceJet,11600,3.2
+Ahmedabad,Sawai Madhopur,Vistara,5500,1.1
+Ahmedabad,Mumbai,SpiceJet,11900,2.5
+Ahmedabad,Pune,IndiGo,4700,2.3
+Ahmedabad,Mahabaleshwar,Air India,11600,2.5
+Ahmedabad,Panchgani,Vistara,11600,2.0
+Ahmedabad,Aurangabad,Akasa Air,7100,2.4
+Ahmedabad,Nashik,Air India,10700,1.2
+Ahmedabad,Shirdi,IndiGo,4000,2.9
+Ahmedabad,Goa,Vistara,7700,3.5
+Ahmedabad,Panaji,Air India,4300,2.8
+Ahmedabad,Kochi,SpiceJet,8400,2.7
+Ahmedabad,Alleppey,Air India,11400,3.4
+Ahmedabad,Wayanad,SpiceJet,10800,2.1
+Ahmedabad,Thiruvananthapuram,Vistara,5300,3.5
+Ahmedabad,Haridwar,Air India,9300,2.1
+Ahmedabad,Nainital,Vistara,7200,2.5
+Ahmedabad,Mussoorie,SpiceJet,9500,1.1
+Ahmedabad,Auli,SpiceJet,10400,2.5
+Ahmedabad,Kedarnath,Air India,4400,2.3
+Ahmedabad,Chamoli,Vistara,5800,3.7
+Ahmedabad,Ramnagar,IndiGo,6200,3.5
+Ahmedabad,Shimla,Akasa Air,9700,1.5
+Ahmedabad,Manali,Akasa Air,4400,2.7
+Ahmedabad,Dharamshala,IndiGo,5800,3.4
+Ahmedabad,Kaza,Air India,5200,1.9
+Ahmedabad,Dalhousie,Vistara,11600,2.3
+Ahmedabad,Srinagar,Akasa Air,7400,1.3
+Ahmedabad,Pahalgam,IndiGo,8300,3.1
+Ahmedabad,Sonamarg,IndiGo,6100,3.7
+Ahmedabad,Darjeeling,SpiceJet,10100,3.2
+Ahmedabad,Kolkata,Air India,11300,1.3
+Ahmedabad,Gosaba,Vistara,11600,1.6
+Ahmedabad,Gangtok,Air India,8700,2.4
+Ahmedabad,Shillong,Vistara,3100,2.4
+Ahmedabad,Cherrapunji,SpiceJet,7000,3.3
+Ahmedabad,Tawang,Air India,9600,3.3
+Ahmedabad,Kaziranga,Akasa Air,3400,1.7
+Ahmedabad,Guwahati,IndiGo,6800,1.4
+Ahmedabad,Mysore,SpiceJet,5500,1.9
+Ahmedabad,Hampi,IndiGo,10600,3.4
+Ahmedabad,Chikmagalur,Vistara,11800,3.9
+Ahmedabad,Bangalore,Air India,3100,2.0
+Ahmedabad,Kodaikanal,Vistara,7100,2.3
+Ahmedabad,Chennai,SpiceJet,8300,1.9
+Ahmedabad,Mahabalipuram,Akasa Air,9500,1.7
+Ahmedabad,Madurai,SpiceJet,10100,3.7
+Ahmedabad,Rameswaram,Akasa Air,10500,1.1
+Ahmedabad,Kanyakumari,IndiGo,8500,3.8
+Ahmedabad,Tirupati,IndiGo,10100,3.9
+Ahmedabad,Visakhapatnam,Vistara,10700,1.6
+Ahmedabad,Gwalior,IndiGo,7700,3.2
+Ahmedabad,Orchha,IndiGo,8600,2.0
+Ahmedabad,Indore,Vistara,4400,1.6
+Ahmedabad,Ujjain,IndiGo,5600,2.9
+Ahmedabad,Umaria,IndiGo,4600,2.2
+Ahmedabad,Mandla,SpiceJet,9700,2.1
+Ahmedabad,Seoni,Vistara,11200,2.6
+Ahmedabad,Bhuj,Air India,5900,2.2
+Ahmedabad,Kevadia,SpiceJet,11400,3.6
+Ahmedabad,Amritsar,Air India,8300,1.4
+Ahmedabad,Chandigarh,SpiceJet,7000,3.1
+Ahmedabad,Puri,Air India,7000,2.4

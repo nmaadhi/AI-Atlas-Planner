@@ -1,0 +1,101 @@
+id,name,city,state,category,lat,lng,best_season,avg_stay_days,rating
+P001,Agra,Agra,Uttar Pradesh,heritage,27.1767,78.0081,Winter,2,4.8
+P002,Varanasi,Varanasi,Uttar Pradesh,religious,25.3176,82.9739,Winter,3,4.6
+P003,Mathura,Mathura,Uttar Pradesh,religious,27.4924,77.6737,Winter,2,4.3
+P004,Vrindavan,Vrindavan,Uttar Pradesh,religious,27.565,77.6593,Winter,2,4.4
+P005,Ayodhya,Ayodhya,Uttar Pradesh,religious,26.7922,82.1998,Winter,2,4.5
+P006,Prayagraj,Prayagraj,Uttar Pradesh,religious,25.4358,81.8463,Winter,2,4.2
+P007,Lucknow,Lucknow,Uttar Pradesh,heritage,26.8467,80.9462,Winter,2,4.3
+P008,Jaipur,Jaipur,Rajasthan,heritage,26.9124,75.7873,Winter,3,4.7
+P009,Udaipur,Udaipur,Rajasthan,heritage,24.5854,73.7125,Winter,3,4.8
+P010,Jaisalmer,Jaisalmer,Rajasthan,heritage,26.9157,70.9083,Winter,3,4.6
+P011,Jodhpur,Jodhpur,Rajasthan,heritage,26.2389,73.0243,Winter,2,4.5
+P012,Pushkar,Pushkar,Rajasthan,religious,26.4883,74.5513,Winter,2,4.3
+P013,Mount Abu,Mount Abu,Rajasthan,nature,24.5926,72.7156,Summer,2,4.2
+P014,Bikaner,Bikaner,Rajasthan,heritage,28.0229,73.3119,Winter,2,4.1
+P015,Ranthambore,Sawai Madhopur,Rajasthan,nature,26.0173,76.3501,Winter,2,4.5
+P016,Mumbai,Mumbai,Maharashtra,heritage,19.076,72.8777,Winter,3,4.5
+P017,Pune,Pune,Maharashtra,heritage,18.5204,73.8567,Winter,2,4.2
+P018,Lonavala,Lonavala,Maharashtra,nature,18.7481,73.4072,Monsoon,2,4.3
+P019,Mahabaleshwar,Mahabaleshwar,Maharashtra,nature,17.9307,73.6477,Summer,2,4.4
+P020,Panchgani,Panchgani,Maharashtra,nature,17.9237,73.8054,Summer,2,4.1
+P021,Aurangabad,Aurangabad,Maharashtra,heritage,19.8762,75.3433,Winter,2,4.2
+P022,Ajanta,Aurangabad,Maharashtra,heritage,20.5519,75.7033,Winter,1,4.8
+P023,Ellora,Aurangabad,Maharashtra,heritage,20.0258,75.178,Winter,1,4.8
+P024,Nashik,Nashik,Maharashtra,religious,20.011,73.7903,Winter,2,4.1
+P025,Shirdi,Shirdi,Maharashtra,religious,19.7645,74.4762,Winter,1,4.5
+P026,North Goa,Goa,Goa,beach,15.5937,73.7431,Winter,4,4.7
+P027,South Goa,Goa,Goa,beach,15.2736,73.968,Winter,4,4.6
+P028,Panaji,Panaji,Goa,heritage,15.4909,73.8278,Winter,2,4.3
+P029,Kochi,Kochi,Kerala,heritage,9.9312,76.2673,Winter,2,4.5
+P030,Munnar,Munnar,Kerala,nature,10.0889,77.0595,Winter,3,4.8
+P031,Alleppey,Alleppey,Kerala,nature,9.4981,76.3388,Winter,2,4.7
+P032,Wayanad,Wayanad,Kerala,nature,11.6854,76.132,Winter,3,4.6
+P033,Kovalam,Thiruvananthapuram,Kerala,beach,8.4004,76.9787,Winter,2,4.4
+P034,Varkala,Thiruvananthapuram,Kerala,beach,8.7363,76.7163,Winter,2,4.5
+P035,Rishikesh,Rishikesh,Uttarakhand,adventure,30.0869,78.2676,Summer,3,4.6
+P036,Haridwar,Haridwar,Uttarakhand,religious,29.9457,78.1642,Winter,2,4.4
+P037,Nainital,Nainital,Uttarakhand,nature,29.3919,79.4542,Summer,2,4.5
+P038,Mussoorie,Mussoorie,Uttarakhand,nature,30.4598,78.0664,Summer,2,4.4
+P039,Auli,Auli,Uttarakhand,adventure,30.5335,79.5739,Winter,3,4.7
+P040,Kedarnath,Kedarnath,Uttarakhand,religious,30.7346,79.0669,Summer,2,4.8
+P041,Badrinath,Badrinath,Uttarakhand,religious,30.7433,79.4938,Summer,2,4.8
+P042,Valley of Flowers,Chamoli,Uttarakhand,nature,30.728,79.6053,Summer,2,4.9
+P043,Jim Corbett,Ramnagar,Uttarakhand,nature,29.53,78.7747,Winter,2,4.6
+P044,Shimla,Shimla,Himachal Pradesh,nature,31.1048,77.1734,Summer,3,4.5
+P045,Manali,Manali,Himachal Pradesh,adventure,32.2396,77.1887,Summer,4,4.6
+P046,Dharamshala,Dharamshala,Himachal Pradesh,nature,32.219,76.3234,Summer,3,4.4
+P047,Spiti Valley,Kaza,Himachal Pradesh,adventure,32.2461,78.0349,Summer,5,4.8
+P048,Kasol,Kasol,Himachal Pradesh,adventure,32.0098,77.315,Summer,3,4.3
+P049,Dalhousie,Dalhousie,Himachal Pradesh,nature,32.5387,75.971,Summer,2,4.4
+P050,Leh,Leh,Ladakh,adventure,34.1526,77.5771,Summer,5,4.8
+P051,Pangong Tso,Leh,Ladakh,nature,33.7595,78.6674,Summer,1,4.9
+P052,Srinagar,Srinagar,Jammu and Kashmir,nature,34.0837,74.7973,Summer,4,4.6
+P053,Gulmarg,Gulmarg,Jammu and Kashmir,adventure,34.0484,74.3805,Winter,3,4.7
+P054,Pahalgam,Pahalgam,Jammu and Kashmir,nature,34.0161,75.315,Summer,2,4.5
+P055,Sonamarg,Sonamarg,Jammu and Kashmir,nature,34.3015,75.2973,Summer,2,4.5
+P056,Darjeeling,Darjeeling,West Bengal,nature,27.041,88.2663,Summer,3,4.6
+P057,Kolkata,Kolkata,West Bengal,heritage,22.5726,88.3639,Winter,3,4.4
+P058,Sunderbans,Gosaba,West Bengal,nature,21.9497,89.1833,Winter,2,4.5
+P059,Gangtok,Gangtok,Sikkim,nature,27.3314,88.6138,Summer,3,4.6
+P060,Pelling,Pelling,Sikkim,nature,27.306,88.2435,Summer,2,4.5
+P061,Shillong,Shillong,Meghalaya,nature,25.5788,91.8933,Summer,3,4.4
+P062,Cherrapunji,Cherrapunji,Meghalaya,nature,25.2702,91.7323,Summer,2,4.5
+P063,Tawang,Tawang,Arunachal Pradesh,nature,27.5878,91.8631,Summer,3,4.6
+P064,Kaziranga,Kaziranga,Assam,nature,26.5775,93.1711,Winter,2,4.7
+P065,Guwahati,Guwahati,Assam,religious,26.1445,91.7362,Winter,2,4.2
+P066,Mysore,Mysore,Karnataka,heritage,12.2958,76.6394,Winter,2,4.5
+P067,Hampi,Hampi,Karnataka,heritage,15.335,76.46,Winter,2,4.8
+P068,Coorg,Madikeri,Karnataka,nature,12.3375,75.8069,Winter,3,4.6
+P069,Gokarna,Gokarna,Karnataka,beach,14.5398,74.3142,Winter,3,4.5
+P070,Chikmagalur,Chikmagalur,Karnataka,nature,13.3161,75.772,Winter,2,4.4
+P071,Bangalore,Bangalore,Karnataka,heritage,12.9716,77.5946,Winter,3,4.3
+P072,Ooty,Ooty,Tamil Nadu,nature,11.4102,76.695,Summer,3,4.4
+P073,Kodaikanal,Kodaikanal,Tamil Nadu,nature,10.2381,77.4892,Summer,3,4.5
+P074,Chennai,Chennai,Tamil Nadu,heritage,13.0827,80.2707,Winter,2,4.1
+P075,Mahabalipuram,Mahabalipuram,Tamil Nadu,heritage,12.6208,80.1945,Winter,1,4.4
+P076,Madurai,Madurai,Tamil Nadu,religious,9.9252,78.1198,Winter,2,4.5
+P077,Rameswaram,Rameswaram,Tamil Nadu,religious,9.2876,79.3129,Winter,2,4.6
+P078,Kanyakumari,Kanyakumari,Tamil Nadu,nature,8.0883,77.5385,Winter,1,4.5
+P079,Tirupati,Tirupati,Andhra Pradesh,religious,13.6288,79.4192,Winter,2,4.7
+P080,Visakhapatnam,Visakhapatnam,Andhra Pradesh,beach,17.6868,83.2185,Winter,3,4.3
+P081,Hyderabad,Hyderabad,Telangana,heritage,17.385,78.4867,Winter,3,4.4
+P082,Khajuraho,Khajuraho,Madhya Pradesh,heritage,24.8318,79.9199,Winter,2,4.6
+P083,Gwalior,Gwalior,Madhya Pradesh,heritage,26.2183,78.1828,Winter,2,4.3
+P084,Orchha,Orchha,Madhya Pradesh,heritage,25.3524,78.6416,Winter,2,4.5
+P085,Bhopal,Bhopal,Madhya Pradesh,heritage,23.2599,77.4126,Winter,2,4.2
+P086,Indore,Indore,Madhya Pradesh,heritage,22.7196,75.8577,Winter,2,4.3
+P087,Ujjain,Ujjain,Madhya Pradesh,religious,23.1765,75.7885,Winter,1,4.5
+P088,Sanchi,Sanchi,Madhya Pradesh,religious,23.487,77.7397,Winter,1,4.4
+P089,Bandhavgarh,Umaria,Madhya Pradesh,nature,23.7225,81.0238,Winter,3,4.7
+P090,Kanha,Mandla,Madhya Pradesh,nature,22.3345,80.6115,Winter,3,4.6
+P091,Pench,Seoni,Madhya Pradesh,nature,21.6425,79.5603,Winter,2,4.5
+P092,Ahmedabad,Ahmedabad,Gujarat,heritage,23.0225,72.5714,Winter,2,4.2
+P093,Kutch,Bhuj,Gujarat,nature,23.7337,69.8597,Winter,3,4.6
+P094,Gir,Talala,Gujarat,nature,21.1158,70.8242,Winter,2,4.5
+P095,Somnath,Veraval,Gujarat,religious,20.888,70.4012,Winter,1,4.7
+P096,Dwarka,Dwarka,Gujarat,religious,22.2442,68.9685,Winter,2,4.6
+P097,Statue of Unity,Kevadia,Gujarat,heritage,21.838,73.7191,Winter,1,4.5
+P098,Amritsar,Amritsar,Punjab,religious,31.634,74.8723,Winter,2,4.8
+P099,Chandigarh,Chandigarh,Chandigarh,heritage,30.7333,76.7794,Winter,2,4.3
+P100,Puri,Puri,Odisha,religious,19.8135,85.8312,Winter,2,4.5

@@ -1,0 +1,6 @@
+.env
+.pydeps/
+frontend-dev.log
+frontend-dev.err
+backend-dev.log
+dist/
